@@ -1,0 +1,298 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-06-10T11:46:02.664Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2999700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "steps.Hooks.setup()"
+            }
+          },
+          {
+            "result": {
+              "duration": 1990084600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "steps.Hooks.LaunchBrowser()"
+            }
+          }
+        ],
+        "line": 87,
+        "name": "User creates a new template and submit for Approval with just (text) to Reviewer and Approver.",
+        "description": "",
+        "id": "whatsapptemplate;user-creates-a-new-template-and-submit-for-approval-with-just-(text)-to-reviewer-and-approver.;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 218846800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "steps.Hooks.ScreenshotOfFailure(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 4340562900,
+              "status": "passed"
+            },
+            "line": 68,
+            "name": "user login to application as Admin and navigates to settings page",
+            "match": {
+              "location": "steps.WhatsapptemplateSteps.user_login_to_application_as_admin_and_navigates_to_settings_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 9373457600,
+              "status": "passed"
+            },
+            "line": 69,
+            "name": "Selects Rules setup and clicks on \"Level 1 \u0026 2\" setup and updates the changes.",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Level 1 \u0026 2\"",
+                  "offset": 34
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.selects_rules_setup_and_clicks_on_setup_and_updates_the_changes(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 6183899400,
+              "status": "passed"
+            },
+            "line": 70,
+            "name": "logs out",
+            "match": {
+              "location": "steps.WhatsappApproverSteps.logs_out()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 370683300,
+              "status": "passed"
+            },
+            "line": 71,
+            "name": "user enters credentials \"creator@mailinator.com\" and \"Admin@1234\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"creator@mailinator.com\"",
+                  "offset": 24
+                },
+                {
+                  "val": "\"Admin@1234\"",
+                  "offset": 53
+                }
+              ],
+              "location": "steps.LoginSteps.user_enters_credentials_and(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 95209500,
+              "status": "passed"
+            },
+            "line": 72,
+            "name": "user clicks on the login button",
+            "match": {
+              "location": "steps.LoginSteps.user_clicks_on_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 871817100,
+              "status": "passed"
+            },
+            "line": 73,
+            "name": "user successfully logged in.",
+            "match": {
+              "location": "steps.LoginSteps.user_successfully_logged_in()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 12256168700,
+              "status": "passed"
+            },
+            "line": 74,
+            "name": "clicks on create new template \"template_\", and taken template creation page.",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"template_\"",
+                  "offset": 30
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.clicks_on_create_new_template_and_taken_template_creation_page(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 13680766000,
+              "status": "passed"
+            },
+            "line": 75,
+            "name": "User selects \"Authentication\", \"Interactive\", \"German\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Authentication\"",
+                  "offset": 13
+                },
+                {
+                  "val": "\"Interactive\"",
+                  "offset": 31
+                },
+                {
+                  "val": "\"German\"",
+                  "offset": 46
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.user_selects_and(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 18257447500,
+              "status": "passed"
+            },
+            "line": 76,
+            "name": "Users types \"Hi+Thank you for your purchase with Nike!+Your order+has been confirmed.+We’re preparing it for shipment.+Estimated delivery:+Track your order here:+We hope you love your gear!\".",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Hi+Thank you for your purchase with Nike!+Your order+has been confirmed.+We’re preparing it for shipment.+Estimated delivery:+Track your order here:+We hope you love your gear!\"",
+                  "offset": 12
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.users_types(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 9176233500,
+              "status": "passed"
+            },
+            "line": 77,
+            "name": "User clicks on Submit for Approval button.",
+            "match": {
+              "location": "steps.WhatsapptemplateSteps.user_clicks_on_submit_for_approval_button()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 382798700,
+              "status": "passed"
+            },
+            "line": 78,
+            "name": "User selects \"reviewer@mailinator.com\" dropdown.",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"reviewer@mailinator.com\"",
+                  "offset": 13
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.User_selects_dropdown(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 11413773300,
+              "status": "passed"
+            },
+            "line": 79,
+            "name": "User selects \"approver@mailinator.com\" and \"Medium\" and clicks on submit button.",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"approver@mailinator.com\"",
+                  "offset": 13
+                },
+                {
+                  "val": "\"Medium\"",
+                  "offset": 43
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.user_selects_and_and_clicks_on_submit_button(java.lang.String,java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 690200,
+              "status": "passed"
+            },
+            "line": 80,
+            "name": "Validate whether created template is submitted for Approval Successfully.",
+            "match": {
+              "location": "steps.WhatsapptemplateSteps.validate_whether_created_template_is_submitted_for_approval_successfully()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 2176822500,
+              "status": "passed"
+            },
+            "line": 81,
+            "name": "Validate whether \"pending\" of submitted for Approval template is showing pending.",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"pending\"",
+                  "offset": 17
+                }
+              ],
+              "location": "steps.WhatsapptemplateSteps.validate_whether_of_submitted_for_approval_template_is_showing_pending(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Sanity"
+          },
+          {
+            "name": "@Whatsapptemplate"
+          },
+          {
+            "name": "@imp"
+          }
+        ]
+      }
+    ],
+    "name": "Whatsapptemplate",
+    "description": "",
+    "id": "whatsapptemplate",
+    "keyword": "Feature",
+    "uri": "file:src/main/resources/Feature/Whatsapptemplate.feature",
+    "tags": []
+  }
+]

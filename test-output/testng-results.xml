@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-10T17:16:02 IST" name="Default suite" finished-at="2025-06-10T17:17:33 IST" duration-ms="91537">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.sanityRunner@22f59fa]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-06-10T17:16:02 IST" name="Default test" finished-at="2025-06-10T17:17:33 IST" duration-ms="91537">
+      <class name="runner.sanityRunner">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:runner.sanityRunner@22f59fa]" started-at="2025-06-10T17:16:02 IST" name="setUpClass" finished-at="2025-06-10T17:16:02 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.sanityRunner@22f59fa]" started-at="2025-06-10T17:16:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-06-10T17:17:33 IST" duration-ms="90921" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User creates a new template and submit for Approval with just (text) to Reviewer and Approver."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Whatsapptemplate]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.sanityRunner@22f59fa]" started-at="2025-06-10T17:17:33 IST" name="tearDownClass" finished-at="2025-06-10T17:17:33 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.sanityRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
